@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sumeet Wakde — Game Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursorDot">
+  <div class="cursor-dot"></div>
+</div>
+<div class="cursor" id="cursorRing">
+  <div class="cursor-ring"></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">SW_DEV</div>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero" style="max-width:100%;padding:0;">
+  <div class="hero-grid"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="bracket bracket-tl"></div>
+  <div class="bracket bracket-tr"></div>
+  <div class="bracket bracket-bl"></div>
+  <div class="bracket bracket-br"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">Game Developer // Unity & Unreal</div>
+    <h1 class="hero-name">Sumeet<br>Wakde</h1>
+    <div class="hero-title">BCA Game Development Graduate</div>
+    <p class="hero-desc">
+      Crafting immersive worlds with Unity & Unreal Engine — from horror survival to stealth adventures. Gameplay systems, enemy AI, and level design are my playground.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-primary"><span>View Projects</span></a>
+      <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+    </div>
+  </div>
+
+  <!-- 
+    COVER IMAGE: Replace the src below with your hero/cover image path.
+    Suggested: a cinematic screenshot from one of your games, or a 3D render.
+    Recommended size: 900×600px or wider, PNG with transparency for best effect.
+  -->
+  <!-- 
+  <div class="cover-img-wrap">
+    <img src="YOUR_COVER_IMAGE.png" alt="Cover" />
+  </div>
+  -->
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    Scroll
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">Profile</div>
+  <h2 class="section-title reveal">About Me</h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm <strong>Sumeet Wakde</strong>, a freshly graduated BCA Game Development student from Ajeenkya D.Y Patil University, Pune — currently exploring opportunities to build exciting experiences in the games industry.</p>
+      <p>I specialise in <strong>Unity (2D & 3D)</strong> and <strong>Unreal Engine</strong>, with hands-on experience building gameplay systems from scratch: player controllers, enemy AI, object pooling, procedural level generation, and UI pipelines.</p>
+      <p>I've shipped four projects across solo and team settings — including a <strong>3D horror game nominated at the Seamedu Awards</strong> and showcased at <strong>IGDC 2025</strong>.</p>
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-num">4</span>
+          <span class="stat-lbl">Games Built</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">2</span>
+          <span class="stat-lbl">Internships</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">8.68</span>
+          <span class="stat-lbl">CGPA</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">IGDC</span>
+          <span class="stat-lbl">Showcase 2025</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile photo area -->
+    <div class="about-photo reveal">
+      <div class="photo-frame">
+        <div class="photo-placeholder-text">
+          <!-- <span>👤</span> -->
+          <!-- Replace the span above with an <img> tag pointing to your photo -->
+          <img src="img/myImage.jpg" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;" />
+        <br>
+          <!-- <small style="opacity:.5">Recommended: portrait, 600×800px</small> -->
+        </div>
+        <div class="photo-corner pc-tl"></div>
+        <div class="photo-corner pc-tr"></div>
+        <div class="photo-corner pc-bl"></div>
+        <div class="photo-corner pc-br"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills" style="max-width:100%;background:linear-gradient(180deg,transparent 0%,rgba(0,20,40,.5) 50%,transparent 100%);">
+  <div style="max-width:1200px;margin:0 auto;padding:0 48px;">
+    <div class="section-label">Capabilities</div>
+    <h2 class="section-title reveal">Skills</h2>
+    <div class="skills-grid reveal">
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">C# Programming</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Unity 3D</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Unity 2D</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Unreal Engine</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Blueprint Programming</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">C++ (Unreal)</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Level Design</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Environment Design</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Enemy AI Systems</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">GitHub</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Diversion VCS</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Jira</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Game Testing / QA</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">UI Development</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Object Pooling</span></div>
+      <div class="skill-chip"><span class="skill-dot"></span><span class="skill-name">Project Management</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROJECTS — rendered dynamically from constants.js -->
+<section id="projects">
+  <div class="section-label">Work</div>
+  <h2 class="section-title reveal">Projects</h2>
+  <div class="projects-grid" id="projects-grid">
+    <!-- Cards injected by JS -->
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">Career</div>
+  <h2 class="section-title reveal">Experience</h2>
+  <div class="exp-list">
+
+    <div class="exp-item reveal">
+      <div class="exp-date">
+        <div class="exp-date-text">Jan 2026 – Apr 2026</div>
+        <div class="exp-date-company">Mythic Motion Studios</div>
+      </div>
+      <div class="exp-dot"></div>
+      <div class="exp-content">
+        <div class="exp-title">Unity Developer — Remote Internship</div>
+        <div class="exp-desc">Worked as a Unity Developer at Mythic Motion Studios Pvt. Ltd, Nagpur, Maharashtra. Contributed to game development projects while gaining hands-on experience in teamwork, project execution, and real-world industry workflows.</div>
+      </div>
+    </div>
+
+    <div class="exp-item reveal">
+      <div class="exp-date">
+        <div class="exp-date-text">Sept 2025 – Dec 2025</div>
+        <div class="exp-date-company">IPage UMS Service Ltd.</div>
+      </div>
+      <div class="exp-dot"></div>
+      <div class="exp-content">
+        <div class="exp-title">Game Developer — Remote Internship</div>
+        <div class="exp-desc">Completed a remote internship at IPage UMS Service Ltd., Hyderabad, Telangana. Collaborated with a professional team, following structured real-world development workflows and contributing to live projects.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="award-box reveal">
+    <div class="award-icon">🏆</div>
+    <div>
+      <div class="award-title">Seamedu Awards — Best 3D Game Nomination</div>
+      <div class="award-desc">"Tatya" was nominated for Best 3D Game at the Seamedu Awards, recognised for its unique concept and gameplay programming. The game was also selected for showcase at IGDC 2025 through Seamedu — one of India's largest game development conferences.</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-label">Academic</div>
+  <h2 class="section-title reveal">Education</h2>
+  <div class="edu-card reveal">
+    <div class="edu-year">Jul 2023 – Present</div>
+    <div>
+      <div class="edu-degree">BCA in Game Development</div>
+      <div class="edu-inst">Ajeenkya D.Y Patil University, Pune</div>
+      <div class="edu-cgpa">CGPA: <strong>8.68</strong> / 10</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Reach Out</div>
+  <h2 class="section-title reveal" style="display:block;text-align:center;">Let's Connect</h2>
+  <p style="color:rgba(232,244,255,.6);max-width:480px;margin:0 auto 8px;text-align:center;" class="reveal">
+    Open to full-time roles, internships, and freelance game development projects.
+  </p>
+  <div class="contact-grid reveal">
+    <a href="mailto:sumeetwakde6@gmail.com" class="contact-chip">
+      <ion-icon name="mail" style="font-size: 20px;"></ion-icon>sumeetwakde6@gmail.com
+    </a>
+    <a href="tel:8237383757" class="contact-chip">
+      <ion-icon name="call" style="font-size: 20px;"></ion-icon>+91 82373 83757
+    </a>
+    <a href="https://www.linkedin.com/in/sumeet-wakde-b0a13b261/" target="_blank" class="contact-chip">
+      <ion-icon name="logo-linkedin" style="font-size: 20px;"></ion-icon>LinkedIn Profile
+    </a>
+    <a href="https://github.com/Sumeet00007" target="_blank" class="contact-chip">
+      <ion-icon name="logo-github" style="font-size: 20px;"></ion-icon>GitHub / Sumeet00007
+    </a>
+  </div>
+</section>
+
+<footer>
+  <span>SUMEET WAKDE</span> &nbsp;·&nbsp; Game Developer &nbsp;·&nbsp; Pune, India &nbsp;·&nbsp; Built with code &amp; creativity
+</footer>
+
+<script src="constants.js"></script>
+<script>
+  /* ── Mobile nav hamburger ── */
+  const hamburger = document.getElementById('navHamburger');
+  const navLinks  = document.getElementById('navLinks');
+  if (hamburger) {
+    hamburger.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('nav-open');
+      hamburger.classList.toggle('nav-hamburger--open', open);
+      hamburger.setAttribute('aria-expanded', open);
+    });
+    // Close on link click
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('nav-open');
+        hamburger.classList.remove('nav-hamburger--open');
+        hamburger.setAttribute('aria-expanded', false);
+      });
+    });
+  }
+
+  /* ── Hide custom cursor on touch devices ── */
+  if (window.matchMedia('(hover: none)').matches) {
+    document.body.style.cursor = 'auto';
+    document.getElementById('cursorDot').style.display  = 'none';
+    document.getElementById('cursorRing').style.display = 'none';
+  }
+
+  /* ── Custom cursor ── */
+  const dot  = document.getElementById('cursorDot');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  function animCursor() {
+    dot.style.left  = mx + 'px';
+    dot.style.top   = my + 'px';
+    rx += (mx - rx) * .14;
+    ry += (my - ry) * .14;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    requestAnimationFrame(animCursor);
+  }
+  animCursor();
+
+  /* ── Render project cards from PROJECTS constant ── */
+  function renderProjectCards() {
+    const grid = document.getElementById('projects-grid');
+    if (!grid || typeof PROJECTS === 'undefined') return;
+
+    grid.innerHTML = PROJECTS.map(p => {
+      const imgInner = p.coverImage
+        ? `<img src="${p.coverImage}" alt="${p.title} screenshot" />`
+        : `<div class="project-img-placeholder">
+             <em>${p.coverEmoji}</em>
+             Add ${p.title} screenshot<br>
+             <small style="opacity:.5">Set coverImage in constants.js</small>
+           </div>`;
+
+      const badge = p.badge
+        ? `<span class="project-badge">${p.badge}</span>` : '';
+
+      const tags = p.tags.slice(0, 4)
+        .map(t => `<span class="tag">${t}</span>`).join('');
+
+      return `
+        <div class="project-card reveal"
+             data-id="${p.id}"
+             style="cursor:pointer;"
+             role="button"
+             tabindex="0"
+             aria-label="View ${p.title} details">
+          <div class="project-img-area">
+            ${imgInner}
+            ${badge}
+          </div>
+          <div class="project-body">
+            <div class="project-name">${p.title}</div>
+            <div class="project-role">${p.role}</div>
+            <p class="project-desc">${p.shortDesc}</p>
+            <div class="project-tags">${tags}</div>
+          </div>
+          <div style="
+            padding: 0 24px 20px;
+            font-family: var(--font-mono);
+            font-size: .65rem;
+            letter-spacing: .18em;
+            color: var(--cyan);
+            text-transform: uppercase;
+            opacity: .6;
+          ">View Details →</div>
+        </div>`;
+    }).join('');
+
+    /* Click & keyboard navigation → project.html?id=<slug> */
+    grid.querySelectorAll('.project-card').forEach(card => {
+      const navigate = () => {
+        window.location.href = `project.html?id=${card.dataset.id}`;
+      };
+      card.addEventListener('click', navigate);
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); navigate(); }
+      });
+    });
+
+    /* Re-run scroll reveal for dynamically added cards */
+    const newCards = grid.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    newCards.forEach(el => obs.observe(el));
+  }
+
+  renderProjectCards();
+
+  /* ── Scroll reveal (static elements) ── */
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  /* ── Glitch title effect on hover ── */
+  const heroName = document.querySelector('.hero-name');
+  if (heroName) {
+    heroName.addEventListener('mouseenter', () => {
+      heroName.style.animation = 'glitch .3s steps(2) 3';
+    });
+    heroName.addEventListener('animationend', () => {
+      heroName.style.animation = '';
+    });
+  }
+</script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
