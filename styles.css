@@ -100,6 +100,7 @@ nav {
   letter-spacing: .2em;
   color: var(--cyan);
   text-shadow: var(--glow);
+  cursor: pointer;
 }
 .nav-links { display: flex; gap: 32px; list-style: none; }
 .nav-links a {
@@ -334,16 +335,26 @@ section { position: relative; z-index: 5; padding: 100px 48px; max-width: 1200px
 /* ══════════════════════════════════════════════
    ABOUT
 ══════════════════════════════════════════════ */
-#about { padding-top: 140px; }
+#about { padding-top: 140px; 
+display: flex; 
+flex-direction: column;
+ gap: 40px;
+justify-content: center; 
+align-items: center; }
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 64px;
-  align-items: start;
+  align-items: center;
+}
+.about-text {
+  width: 100%;
+  text-align: center;
 }
 .about-text p { color: rgba(232,244,255,.72); margin-bottom: 18px; }
 .about-text p strong { color: var(--cyan); }
+.stats-row { justify-content: center; }
 
 .stats-row {
   display: flex; flex-wrap: wrap; gap: 20px;
